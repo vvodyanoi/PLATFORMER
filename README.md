@@ -1,2 +1,2 @@
 # PLATFORMER
-A simple platformer 
+*A simple platformer where you collect coins.*
